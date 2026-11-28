@@ -112,6 +112,8 @@ Summarize what is useful and what is too sparse to trust.
 
 If you want a reproducible Agent Analytics snapshot recipe, use [`docs/agent-analytics-snapshot.md`](docs/agent-analytics-snapshot.md).
 
+To run the loop from your agent without cloning this template, install the `agent-analytics-autoresearch` skill from [Agent-Analytics/skills](https://github.com/Agent-Analytics/skills): `npx skills add agent-analytics/skills`.
+
 For private products, keep `brief.md`, `data/`, `results.tsv`, and `final_variants.md` in a private run repo or private fork. The public template should only contain sample or sanitized data.
 
 ## Try The Demo
